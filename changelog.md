@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 (Node.js support requirements have sometimes increased in minor or patch releases.)
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.2.4] - 2026-12-02
+
+### Documentation
+
+- Update the readme’s contributing section to describe `chagent`, link to the changelog, and simplify the guidance on unsolicited pull requests.
+
+### Maintenance
+
+- Update `nano-spawn`, which runs `osascript` on macOS, from `^2.1.0` to `^3.0.0`.
+- Add `chagent` 0.8 to `pnpm release` to maintain a changelog with backfilled release history, and upgrade the GitHub release-notes action to v3.
+- Refresh the GitHub Actions for pnpm setup in CI and dependency updates, repository metadata sync, and automated dependency-update pull requests.
+- Refresh shared-config, tsdown, Vitest, brewpub, and CLI-help tooling. Use shared-config defaults to exclude the changelog from ESLint and CSpell and exempt `chagent` from Knip’s unused-dependency check.
+- Update pnpm to 12.25.1 and remove the obsolete `unrs-resolver` build approval.
+
 ## [1.2.3] - 2026-11-01
 
 ### Maintenance
@@ -193,3 +209,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.2.1]: https://github.com/kitschpatrol/poptab/compare/v1.2.0...v1.2.1
 [1.2.2]: https://github.com/kitschpatrol/poptab/compare/v1.2.1...v1.2.2
 [1.2.3]: https://github.com/kitschpatrol/poptab/compare/v1.2.2...v1.2.3
+[1.2.4]: https://github.com/kitschpatrol/poptab/compare/v1.2.3...v1.2.4
