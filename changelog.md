@@ -9,6 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.2.5] - 2027-01-01
+
+### Documentation
+
+- Update the readme’s contributing section to credit `brewpub` for publishing the Homebrew formula.
+
+### Maintenance
+
+- Update `yargs`, which parses CLI arguments, from `^18.2.0` to `^18.2.1`.
+- Refresh shared-config, chagent, tsdown, brewpub, and CLI-help tooling.
+- Update pnpm to 12.31.0 and migrate the ESLint 10 exception for `eslint-plugin-jsx-a11y` from the deprecated `peerDependencyRules` setting to a `:peer` override.
+- Allow pnpm to link tsdown’s bundled agent skill.
+- Refresh the GitHub Actions for Node.js setup, release notes, GitHub releases, repository metadata sync, and automated dependency-update pull requests.
+- Use `git merge-base --is-ancestor` to verify that release tags point to commits on the default branch.
+- Update the MIT license’s copyright notice through 2027.
+
 ## [1.2.4] - 2026-12-02
 
 ### Documentation
@@ -210,3 +226,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.2.2]: https://github.com/kitschpatrol/poptab/compare/v1.2.1...v1.2.2
 [1.2.3]: https://github.com/kitschpatrol/poptab/compare/v1.2.2...v1.2.3
 [1.2.4]: https://github.com/kitschpatrol/poptab/compare/v1.2.3...v1.2.4
+[1.2.5]: https://github.com/kitschpatrol/poptab/compare/v1.2.4...v1.2.5
