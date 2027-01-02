@@ -6,6 +6,8 @@ overrides:
 permissions:
   '@kitschpatrol/shared-config':
     skills: true
+  tsdown:
+    skills: true
 publicHoistPattern:
   - '@kitschpatrol/repo-config'
   - '@kitschpatrol/typescript-config'
